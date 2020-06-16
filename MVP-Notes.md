@@ -1,4 +1,4 @@
-Quora Wiki
+Queria(Quora clone) Wiki
 
 
 • Questions
