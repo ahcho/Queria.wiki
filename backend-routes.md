@@ -21,7 +21,7 @@
 * DELETE /api/questions/:id - remove a question
 
 ## `answers`
-* GET /api/:question_id/answers - show all answers
+* GET /api/:question_id/answers - show relevant answers (filtered by data/params)
 * POST /api/:question_id/answers - create an answer 
 * PATCH /api/:question_id//answers/:id - edit an answer
 * DELETE /api/:question_id/answers/:id - remove an answer
