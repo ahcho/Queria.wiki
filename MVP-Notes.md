@@ -1,3 +1,4 @@
+```
 Queria(Quora clone) Wiki
 
 
@@ -7,3 +8,4 @@ Queria(Quora clone) Wiki
 • Topics/Tags
 • Bonus: Upvotes, order questions by popularity
 • Bonus: Replies to comments
+```
