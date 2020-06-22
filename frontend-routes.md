@@ -1,6 +1,6 @@
 
 ## `Frontend Routes`
-```
+
 components are organized as follows:
 
 * Root
@@ -37,4 +37,3 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /questions/:questionId/edit
    * QuestionForm
-```
