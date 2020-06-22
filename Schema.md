@@ -19,7 +19,7 @@
 | `id`            | integer       |  not null, indexed, unique, primary key   |
 | `title`      | string        |   not null     |
 | `body`        | string        |  not null    |
-| `tag`          |   string            |  not null   |
+| `tag` (tag_id)         |   string            |  not null   |
 | `author_id`             |    integer           |  not null, foreign KEY      |
 * index on `id, unique: true`
 * `author_id` references `users`
