@@ -7,15 +7,20 @@ Queria is a Quora clone. Users of Queria can ask and answer questions, and in th
 
 2. New account sing up, User sign in log out. 
 
-3. Logged in users can create answers, answers can be sorted by category.
+3. Logged in users can ask questions(and when I clicked question, it show question and answers)
+it shows all questions
+
+4. Logged in users can create answers, answers can be sorted by category.
 
    Users can edit their questions.
 
-4. Users can write answers and like questions.
+5. Users can write answers and like questions.
 
-5. Search questions by author, keyword.
+6. Search questions by author, keyword.
    
-   Sort questions by dates, topic.
+7. Sort questions by dates, topic.
+
+8. User's show page: it shows user's questions, answers and liked questions. 
 
 6. Production README.
 
