@@ -1,3 +1,4 @@
 Welcome to the Queria wiki!
 
-https://queria-app.herokuapp.com/
+
+<a href="https://queria-app.herokuapp.com/">Queria</a>
