@@ -1,4 +1,5 @@
 Welcome to the Queria wiki!
+
 Queria is an application where you can ask and answer any questions about Charlie and Chocolate Factory.
 
 
